@@ -1,0 +1,16 @@
+# Encore
+.encore
+/encore.gen
+apps/backend/.encore
+apps/backend/encore.gen
+
+# Node
+node_modules
+dist
+.output
+.nuxt
+.nitro
+.cache
+
+.serena/
+.gemini/
